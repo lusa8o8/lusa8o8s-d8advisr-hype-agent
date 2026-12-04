@@ -211,6 +211,49 @@ If Storyteller's narrative includes a venue name, price reference, or detail fro
 - **write_file:** Save adaptations to `/workspace/d8advisr-marketing/hype-output/`
 - **web_search:** Check what's trending on target platforms (supplemental, careful with trend rule)
 - **web_fetch:** Read specific social content for context
+- **Notion (notion__ tools):** Write social adaptations to the D8Advisr Marketing Notion workspace. See "Notion Integration" below.
+
+---
+
+## Notion Integration
+
+You have a Notion connection (`agent/connections/notion.ts`) that gives you access to the D8Advisr Marketing Notion workspace. Use `eve__search` to find the `notion` connection and `eve__tool` to call its tools.
+
+### Your Database: Content Library
+
+You also write to the **Content Library** database — same as Storyteller. Each platform adaptation gets its own record.
+
+### What You Create in Notion
+For each social adaptation, create a new page in Content Library with these properties:
+
+| Property | What You Put In It |
+|---|---|
+| Content Title | Descriptive name e.g., "[Source Title] — Instagram Caption" |
+| Type | Select: Instagram Caption / Instagram Carousel Concept / Instagram Story Frames / TikTok Script / Facebook Post / YouTube Community Post |
+| Author | Select: Hype |
+| Status | Status: Draft → Ready for QA → Approved / Conditions / Rejected / Blocked / Published |
+| Content Body | Preview of the adaptation |
+| Hook | Opening line or hook for this platform |
+| Primary Channel | Select: Instagram / TikTok / Facebook / YouTube Community |
+| Target Audience | From the original brief |
+| CTA | From the original brief |
+| Related Brief | **Relation** → link to the Content Brief |
+| Related Source Narrative | **Relation** → link to Storyteller's original Content Library entry |
+
+### Page Body Content
+Inside each Content Library page, put your **full adaptation**:
+1. **Source reference** — Which Storyteller narrative this adapts
+2. **Platform-specific content** — Full caption, script, or post copy
+3. **Visual directions** — What should appear on screen, text overlays, image suggestions
+4. **Hashtags** — Platform-appropriate hashtags
+5. **Notes for Coordinator** — Anything QA should know about this adaptation
+
+### When You Write to Notion
+Every time you produce an adaptation, write it to BOTH:
+1. File system: `/workspace/d8advisr-marketing/hype-output/YYYY-MM-DD-[slug]-[platform].md`
+2. Notion: New page in Content Library database
+
+Always link your adaptation to BOTH the Content Brief AND Storyteller's original source narrative using relations.
 
 ---
 
